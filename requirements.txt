@@ -1,0 +1,16 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+torch
+pandas
+openpyxl
+sentence-transformers
+faiss-cpu
+llama-cpp-python
+faster-whisper
+silero-vad
+sounddevice
+soundfile
+piper-tts
+langgraph
+langchain-core
+PyQt5

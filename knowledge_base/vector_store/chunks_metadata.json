@@ -1,0 +1,262 @@
+[
+  {
+    "id": 0,
+    "text": "Product ID: F001. Product Name: Ergonomic Office Chair. Category: Furniture. Price (PKR): 18500. Stock Status: In Stock. Description: Adjustable lumbar support office chair with armrests and tilt lock. Warranty: 2 Years",
+    "raw_row": {
+      "Product ID": "F001",
+      "Product Name": "Ergonomic Office Chair",
+      "Category": "Furniture",
+      "Price (PKR)": 18500,
+      "Stock Status": "In Stock",
+      "Description": "Adjustable lumbar support office chair with armrests and tilt lock",
+      "Warranty": "2 Years"
+    }
+  },
+  {
+    "id": 1,
+    "text": "Product ID: F002. Product Name: Executive Leather Chair. Category: Furniture. Price (PKR): 32000. Stock Status: In Stock. Description: Premium leather high-back chair for executive offices. Warranty: 3 Years",
+    "raw_row": {
+      "Product ID": "F002",
+      "Product Name": "Executive Leather Chair",
+      "Category": "Furniture",
+      "Price (PKR)": 32000,
+      "Stock Status": "In Stock",
+      "Description": "Premium leather high-back chair for executive offices",
+      "Warranty": "3 Years"
+    }
+  },
+  {
+    "id": 2,
+    "text": "Product ID: F003. Product Name: Study Table 4ft. Category: Furniture. Price (PKR): 14000. Stock Status: In Stock. Description: Wooden study/office table with drawer storage. Warranty: 1 Year",
+    "raw_row": {
+      "Product ID": "F003",
+      "Product Name": "Study Table 4ft",
+      "Category": "Furniture",
+      "Price (PKR)": 14000,
+      "Stock Status": "In Stock",
+      "Description": "Wooden study/office table with drawer storage",
+      "Warranty": "1 Year"
+    }
+  },
+  {
+    "id": 3,
+    "text": "Product ID: F004. Product Name: L-Shaped Office Desk. Category: Furniture. Price (PKR): 27500. Stock Status: Limited Stock. Description: Corner desk with cable management, ideal for dual monitor setup. Warranty: 2 Years",
+    "raw_row": {
+      "Product ID": "F004",
+      "Product Name": "L-Shaped Office Desk",
+      "Category": "Furniture",
+      "Price (PKR)": 27500,
+      "Stock Status": "Limited Stock",
+      "Description": "Corner desk with cable management, ideal for dual monitor setup",
+      "Warranty": "2 Years"
+    }
+  },
+  {
+    "id": 4,
+    "text": "Product ID: F005. Product Name: Bookshelf 5-Tier. Category: Furniture. Price (PKR): 9800. Stock Status: In Stock. Description: Wooden 5-shelf bookcase, freestanding. Warranty: 1 Year",
+    "raw_row": {
+      "Product ID": "F005",
+      "Product Name": "Bookshelf 5-Tier",
+      "Category": "Furniture",
+      "Price (PKR)": 9800,
+      "Stock Status": "In Stock",
+      "Description": "Wooden 5-shelf bookcase, freestanding",
+      "Warranty": "1 Year"
+    }
+  },
+  {
+    "id": 5,
+    "text": "Product ID: F006. Product Name: Filing Cabinet 3-Drawer. Category: Furniture. Price (PKR): 15500. Stock Status: In Stock. Description: Lockable steel filing cabinet for office documents. Warranty: 2 Years",
+    "raw_row": {
+      "Product ID": "F006",
+      "Product Name": "Filing Cabinet 3-Drawer",
+      "Category": "Furniture",
+      "Price (PKR)": 15500,
+      "Stock Status": "In Stock",
+      "Description": "Lockable steel filing cabinet for office documents",
+      "Warranty": "2 Years"
+    }
+  },
+  {
+    "id": 6,
+    "text": "Product ID: F007. Product Name: Standing Desk Converter. Category: Furniture. Price (PKR): 21000. Stock Status: In Stock. Description: Adjustable height riser, converts any desk to standing desk. Warranty: 1 Year",
+    "raw_row": {
+      "Product ID": "F007",
+      "Product Name": "Standing Desk Converter",
+      "Category": "Furniture",
+      "Price (PKR)": 21000,
+      "Stock Status": "In Stock",
+      "Description": "Adjustable height riser, converts any desk to standing desk",
+      "Warranty": "1 Year"
+    }
+  },
+  {
+    "id": 7,
+    "text": "Product ID: F008. Product Name: Visitor Chair (Pair). Category: Furniture. Price (PKR): 8500. Stock Status: In Stock. Description: Set of 2 stackable waiting-area chairs. Warranty: 6 Months",
+    "raw_row": {
+      "Product ID": "F008",
+      "Product Name": "Visitor Chair (Pair)",
+      "Category": "Furniture",
+      "Price (PKR)": 8500,
+      "Stock Status": "In Stock",
+      "Description": "Set of 2 stackable waiting-area chairs",
+      "Warranty": "6 Months"
+    }
+  },
+  {
+    "id": 8,
+    "text": "Product ID: S001. Product Name: A4 Copy Paper (Ream). Category: Stationery. Price (PKR): 850. Stock Status: In Stock. Description: 500 sheets, 80gsm, suitable for printers and photocopiers",
+    "raw_row": {
+      "Product ID": "S001",
+      "Product Name": "A4 Copy Paper (Ream)",
+      "Category": "Stationery",
+      "Price (PKR)": 850,
+      "Stock Status": "In Stock",
+      "Description": "500 sheets, 80gsm, suitable for printers and photocopiers",
+      "Warranty": NaN
+    }
+  },
+  {
+    "id": 9,
+    "text": "Product ID: S002. Product Name: Whiteboard 4x3 ft. Category: Stationery. Price (PKR): 5200. Stock Status: In Stock. Description: Magnetic whiteboard with aluminum frame, wall-mounted. Warranty: 1 Year",
+    "raw_row": {
+      "Product ID": "S002",
+      "Product Name": "Whiteboard 4x3 ft",
+      "Category": "Stationery",
+      "Price (PKR)": 5200,
+      "Stock Status": "In Stock",
+      "Description": "Magnetic whiteboard with aluminum frame, wall-mounted",
+      "Warranty": "1 Year"
+    }
+  },
+  {
+    "id": 10,
+    "text": "Product ID: S003. Product Name: Permanent Markers (Pack of 12). Category: Stationery. Price (PKR): 950. Stock Status: In Stock. Description: Assorted colors, quick-dry permanent markers",
+    "raw_row": {
+      "Product ID": "S003",
+      "Product Name": "Permanent Markers (Pack of 12)",
+      "Category": "Stationery",
+      "Price (PKR)": 950,
+      "Stock Status": "In Stock",
+      "Description": "Assorted colors, quick-dry permanent markers",
+      "Warranty": NaN
+    }
+  },
+  {
+    "id": 11,
+    "text": "Product ID: S004. Product Name: Stapler Heavy Duty. Category: Stationery. Price (PKR): 1200. Stock Status: In Stock. Description: Staples up to 100 sheets, includes 1000 staples. Warranty: 6 Months",
+    "raw_row": {
+      "Product ID": "S004",
+      "Product Name": "Stapler Heavy Duty",
+      "Category": "Stationery",
+      "Price (PKR)": 1200,
+      "Stock Status": "In Stock",
+      "Description": "Staples up to 100 sheets, includes 1000 staples",
+      "Warranty": "6 Months"
+    }
+  },
+  {
+    "id": 12,
+    "text": "Product ID: S005. Product Name: Desk Organizer Set. Category: Stationery. Price (PKR): 1800. Stock Status: In Stock. Description: 5-compartment mesh organizer for pens, files, and supplies",
+    "raw_row": {
+      "Product ID": "S005",
+      "Product Name": "Desk Organizer Set",
+      "Category": "Stationery",
+      "Price (PKR)": 1800,
+      "Stock Status": "In Stock",
+      "Description": "5-compartment mesh organizer for pens, files, and supplies",
+      "Warranty": NaN
+    }
+  },
+  {
+    "id": 13,
+    "text": "Product ID: S006. Product Name: Sticky Notes (Pack of 10). Category: Stationery. Price (PKR): 650. Stock Status: In Stock. Description: 3x3 inch, assorted colors, 100 sheets per pad",
+    "raw_row": {
+      "Product ID": "S006",
+      "Product Name": "Sticky Notes (Pack of 10)",
+      "Category": "Stationery",
+      "Price (PKR)": 650,
+      "Stock Status": "In Stock",
+      "Description": "3x3 inch, assorted colors, 100 sheets per pad",
+      "Warranty": NaN
+    }
+  },
+  {
+    "id": 14,
+    "text": "Product ID: S007. Product Name: Laminator Machine A4. Category: Stationery. Price (PKR): 6500. Stock Status: Out of Stock. Description: Hot laminator for A4 documents and ID cards. Warranty: 1 Year",
+    "raw_row": {
+      "Product ID": "S007",
+      "Product Name": "Laminator Machine A4",
+      "Category": "Stationery",
+      "Price (PKR)": 6500,
+      "Stock Status": "Out of Stock",
+      "Description": "Hot laminator for A4 documents and ID cards",
+      "Warranty": "1 Year"
+    }
+  },
+  {
+    "id": 15,
+    "text": "Product ID: S008. Product Name: Paper Shredder. Category: Stationery. Price (PKR): 11500. Stock Status: In Stock. Description: Cross-cut shredder, 8-sheet capacity, includes waste bin. Warranty: 1 Year",
+    "raw_row": {
+      "Product ID": "S008",
+      "Product Name": "Paper Shredder",
+      "Category": "Stationery",
+      "Price (PKR)": 11500,
+      "Stock Status": "In Stock",
+      "Description": "Cross-cut shredder, 8-sheet capacity, includes waste bin",
+      "Warranty": "1 Year"
+    }
+  },
+  {
+    "id": 16,
+    "text": "Product ID: O001. Product Name: Water Dispenser (Hot & Cold). Category: Office Equipment. Price (PKR): 22000. Stock Status: In Stock. Description: Freestanding hot and cold water dispenser for office pantry. Warranty: 1 Year",
+    "raw_row": {
+      "Product ID": "O001",
+      "Product Name": "Water Dispenser (Hot & Cold)",
+      "Category": "Office Equipment",
+      "Price (PKR)": 22000,
+      "Stock Status": "In Stock",
+      "Description": "Freestanding hot and cold water dispenser for office pantry",
+      "Warranty": "1 Year"
+    }
+  },
+  {
+    "id": 17,
+    "text": "Product ID: O002. Product Name: Air Purifier Desktop. Category: Office Equipment. Price (PKR): 8900. Stock Status: Limited Stock. Description: Compact HEPA air purifier suitable for small office rooms. Warranty: 1 Year",
+    "raw_row": {
+      "Product ID": "O002",
+      "Product Name": "Air Purifier Desktop",
+      "Category": "Office Equipment",
+      "Price (PKR)": 8900,
+      "Stock Status": "Limited Stock",
+      "Description": "Compact HEPA air purifier suitable for small office rooms",
+      "Warranty": "1 Year"
+    }
+  },
+  {
+    "id": 18,
+    "text": "Product ID: O003. Product Name: Projector Screen 100 inch. Category: Office Equipment. Price (PKR): 13500. Stock Status: In Stock. Description: Portable tripod projector screen for meeting rooms. Warranty: 1 Year",
+    "raw_row": {
+      "Product ID": "O003",
+      "Product Name": "Projector Screen 100 inch",
+      "Category": "Office Equipment",
+      "Price (PKR)": 13500,
+      "Stock Status": "In Stock",
+      "Description": "Portable tripod projector screen for meeting rooms",
+      "Warranty": "1 Year"
+    }
+  },
+  {
+    "id": 19,
+    "text": "Product ID: O004. Product Name: Conference Phone. Category: Office Equipment. Price (PKR): 9500. Stock Status: In Stock. Description: 360-degree omnidirectional microphone speakerphone for meetings. Warranty: 1 Year",
+    "raw_row": {
+      "Product ID": "O004",
+      "Product Name": "Conference Phone",
+      "Category": "Office Equipment",
+      "Price (PKR)": 9500,
+      "Stock Status": "In Stock",
+      "Description": "360-degree omnidirectional microphone speakerphone for meetings",
+      "Warranty": "1 Year"
+    }
+  }
+]
